@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="consent.js"></script>
+<title>Hedge Trimming — Treevolution</title>
+<meta name="description" content="Neat, dense, well-shaped hedges, from small garden borders to tall boundary screens. Treevolution Tree Surgery, Guildford &amp; Surrey.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0A}
+*{box-sizing:border-box}
+a{color:#578F28;text-decoration:none}a:hover{color:#6BAA34}
+h1,h2,h3{font-family:Montserrat,sans-serif;margin:0}
+input,select,textarea{font:inherit}
+.tv-tile img{transition:transform .6s ease}.tv-tile:hover img{transform:scale(1.06)}
+@media (max-width: 760px){.tv-gal{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:180px!important}.tv-gal>*{grid-column:span 1!important;grid-row:span 1!important}.tv-gal>*:first-child{grid-column:span 2!important}}
+.tv-track{animation:tvscroll 85s linear infinite}
+.tv-marquee:hover .tv-track{animation-play-state:paused}
+@keyframes tvscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.tv-track{animation:none}.tv-marquee{overflow-x:auto}}
+</style>
+<style>
+.tv-burger,.tv-phone-m{display:none}
+@media (max-width: 900px){
+.tv-header{position:relative!important;display:grid!important;grid-template-columns:auto 1fr auto;align-items:center;gap:10px!important;padding:12px 16px!important}
+.tv-burger{display:flex;grid-column:1;grid-row:1;align-items:center;justify-content:center;width:46px;height:46px;padding:0;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);border-radius:12px;color:#FFFFFF;cursor:pointer}
+.tv-burger svg .tv-x{display:none}.tv-burger[aria-expanded="true"] svg .tv-bars{display:none}.tv-burger[aria-expanded="true"] svg .tv-x{display:inline}
+.tv-logo{grid-column:2;grid-row:1;justify-self:center}.tv-logo img{height:60px!important}
+.tv-phone,.tv-phone-m{grid-column:3;grid-row:1;justify-self:end;display:flex!important;align-items:center;gap:6px!important;padding:10px 14px!important;min-height:46px;font-size:14px!important;font-weight:700;white-space:nowrap;border-radius:999px;background:#FFFFFF;color:#0A0A0A!important}
+.tv-nav{display:none!important;position:absolute;z-index:50;top:100%;left:12px;right:12px;flex-direction:column;align-items:stretch!important;gap:0!important;padding:8px 20px 16px;background:#111111;border:1px solid rgba(255,255,255,0.12);border-radius:16px;box-shadow:0 20px 40px rgba(0,0,0,0.5);font-size:17px!important}
+.tv-nav.tv-open{display:flex!important}
+.tv-nav a{padding:14px 0!important;border-bottom:1px solid rgba(255,255,255,0.08)!important;color:#FFFFFF!important}
+.tv-nav a:last-child{border-bottom:0!important}
+.tv-nav a[href="#quote"][style*="background"]{margin-top:12px;text-align:center;padding:14px 20px!important;color:#FFFFFF!important}
+}
+@media (max-width: 400px){.tv-phone svg,.tv-phone-m svg{display:none}.tv-phone,.tv-phone-m{padding:10px 12px!important;font-size:13px!important}.tv-logo img{height:52px!important}}
+</style>
+<style>
+.tv-cta{flex:1 1 100%;width:100%;max-width:1280px;margin:48px auto 0;display:flex;flex-wrap:wrap;gap:14px}
+.tv-cta a{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;min-height:54px;border-radius:999px;font-weight:700;font-size:17px;transition:transform .2s ease,filter .2s ease}
+.tv-cta a:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.tv-cta-call,.tv-cta-call:hover{background:#FFFFFF;color:#0A0A0A}
+.tv-cta-enq,.tv-cta-enq:hover{background:#578F28;color:#FFFFFF}
+.tv-cta-g .tv-cta-call,.tv-cta-g .tv-cta-call:hover{background:#0A0A0A;color:#FFFFFF}
+.tv-cta-g .tv-cta-enq,.tv-cta-g .tv-cta-enq:hover{background:#FFFFFF;color:#0A0A0A}
+.tv-cta-pad{padding:0 32px}
+@media (max-width: 600px){.tv-cta{flex-wrap:nowrap;gap:10px}.tv-cta a{flex:1 1 0;min-width:0;padding:14px 12px;gap:6px;font-size:15px;white-space:nowrap}}
+@media (max-width: 600px){.tv-hero-btns{flex-wrap:nowrap!important;gap:10px!important}.tv-hero-btns a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;padding:14px 12px!important;font-size:15px!important}}
+@media (max-width: 360px){.tv-cta a svg{display:none}}
+</style>
+<style>
+.tv-dd{position:relative}
+.tv-dd-btn{background:none;border:0;margin:0;font:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tv-dd-btn svg{transition:transform .2s ease}
+.tv-dd.tv-open .tv-dd-btn svg{transform:rotate(180deg)}
+.tv-dd-menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:14px;min-width:270px;z-index:60}
+.tv-dd.tv-open .tv-dd-menu{display:block}
+@media (hover: hover) and (min-width: 901px){.tv-dd:hover .tv-dd-menu{display:block}.tv-dd:hover .tv-dd-btn svg{transform:rotate(180deg)}}
+.tv-dd-panel{display:flex;flex-direction:column;background:#141414;border:1px solid #2E2E2E;border-radius:16px;padding:8px;box-shadow:0 20px 40px rgba(0,0,0,0.5)}
+.tv-dd-panel a{padding:11px 14px;border-radius:10px;color:#F5F5F2;font-size:15px;font-weight:500;white-space:nowrap}
+.tv-dd-panel a:hover,.tv-dd-panel a:focus-visible{background:#1F1F1F;color:#6BAA34}
+.tv-dd-panel a[aria-current="page"]{color:#578F28}
+.tv-dd-panel .tv-dd-all{border-bottom:1px solid #262626;border-radius:10px 10px 0 0;margin-bottom:4px;color:#BDBDBD}
+@media (max-width: 900px){
+.tv-nav{max-height:calc(100vh - 100px);overflow-y:auto;flex-wrap:nowrap!important}
+.tv-nav .tv-dd-btn{width:100%;justify-content:space-between;padding:14px 0!important;border-bottom:1px solid rgba(255,255,255,0.08)!important;color:#FFFFFF!important;font-size:17px}
+.tv-dd-menu{position:static;transform:none;padding:0;min-width:0}
+.tv-dd-panel{background:none;border:0;box-shadow:none;padding:4px 0 8px 14px}
+.tv-nav .tv-dd-panel a{padding:11px 0!important;border-bottom:0!important;color:#BDBDBD!important;font-size:16px;border-radius:0}
+.tv-nav .tv-dd-panel a[aria-current="page"]{color:#578F28!important}
+}
+</style>
+<style id="tv-qfix">@media (max-width: 600px){#quote>div{padding:28px 20px!important;gap:28px!important;border-radius:22px!important}#quote form{grid-template-columns:minmax(0,1fr)!important}#quote form>*{grid-column:1/-1!important}#quote input,#quote select,#quote textarea{font-size:16px!important}}</style>
+<style>.tv-hide{display:none!important}html{scroll-behavior:smooth}</style>
+<style>a[href^="mailto:"]{overflow-wrap:anywhere}</style>
+</head>
+<body>
+<div style="font-family: Inter, sans-serif; color: #F5F5F2; background: #0A0A0A; min-height: 100vh">
+
+<header class="tv-header" style="max-width: 1280px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<button type="button" class="tv-burger" aria-label="Open menu" aria-expanded="false" aria-controls="tv-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><g class="tv-bars"><path d="M4 7h16M4 12h16M4 17h16"></path></g><g class="tv-x"><path d="M6 6l12 12M18 6L6 18"></path></g></svg></button>
+<a class="tv-logo" href="index.html" aria-label="Treevolution Tree Surgery, home" style="display: flex; align-items: center"><img src="images/logo-transparent.png" alt="Treevolution Tree Surgery" style="height: 64px; width: auto; display: block"></a>
+<nav id="tv-nav" class="tv-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px; font-weight: 500">
+<a href="index.html" style="color: #BDBDBD">Home</a>
+<a href="index.html#about" style="color: #BDBDBD">About</a>
+<div class="tv-dd"><button type="button" class="tv-dd-btn" aria-expanded="false" aria-controls="tv-dd-menu" style="color: #F5F5F2">Services<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button><div class="tv-dd-menu" id="tv-dd-menu"><div class="tv-dd-panel"><a class="tv-dd-all" href="index.html#services">All services</a><a href="tree-pruning.html">Tree pruning &amp; crown work</a><a href="tree-removal-felling.html">Tree removals &amp; felling</a><a href="stump-grinding.html">Stump grinding &amp; removal</a><a href="hedge-trimming.html" aria-current="page">Hedge trimming</a><a href="emergency-call-outs.html">Emergency call-outs</a><a href="tree-health.html">Tree health</a></div></div></div>
+<a href="#gallery" style="color: #BDBDBD">Our work</a>
+<a href="#reviews" style="color: #BDBDBD">Reviews</a>
+<a href="contact.html" style="color: #BDBDBD">Contact</a>
+<a href="#quote" style="background: #578F28; color: #FFFFFF; padding: 12px 22px; border-radius: 999px; font-weight: 600">Get a free quote</a>
+</nav>
+<a class="tv-phone-m" href="tel:+441483694144"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3F6A1D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>01483 694144</a>
+</header>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 48px 32px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0">
+<h1 style="font-size: clamp(44px, 6vw, 84px); line-height: 0.98; letter-spacing: -2px; font-weight: 900; text-transform: uppercase">Hedge Trimming</h1>
+<p style="margin: 28px 0 36px; font-size: 20px; line-height: 1.55; color: #BDBDBD; max-width: 560px">Neat, dense, well-shaped hedges, from small garden borders to tall boundary screens.</p>
+<div class="tv-hero-btns" style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#quote" style="background: #578F28; color: #FFFFFF; padding: 18px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Get My FREE Tree Assessment</a>
+<a href="tel:+441483694144" style="border: 1.5px solid #3A3A3A; color: #F5F5F2; padding: 18px 30px; border-radius: 999px; font-weight: 600; font-size: 17px">Call 01483 694144</a>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; position: relative; aspect-ratio: 5 / 4; border-radius: 24px; overflow: hidden; border: 1px solid #262626; background: #16230F">
+<img src="images/work/hedge-after-crop.jpg" alt="Tall conifer hedge neatly cut back by Treevolution" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+</div>
+</section>
+
+<section style="background: #578F28; color: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 28px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; font-weight: 700; font-size: 15px">
+<div>✓ FREE site assessments and quotations</div>
+<div>✓ Fully insured and professionally equipped</div>
+<div>✓ Domestic and commercial tree work</div>
+<div>✓ All green waste cleared away</div>
+<div>✓ Friendly, reliable local service</div>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 120px 32px 0; display: flex; flex-wrap: wrap; gap: 56px">
+<h2 style="flex: 1 1 360px; min-width: 0; font-size: clamp(36px, 4.5vw, 56px); letter-spacing: -1.5px; line-height: 1.02">Hedge trimming in Guildford &amp; Surrey</h2>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px; font-size: 18px; line-height: 1.7; color: #BDBDBD">
+<p style="margin: 0">A well-kept hedge gives you privacy, shelter and a smart frontage. Left alone, it can quickly become overgrown, gappy and hard to manage.</p>
+<p style="margin: 0">We trim hedges of all sizes to a clean, even finish, and can reduce overgrown hedges back to a manageable height and width. All clippings are cleared away when we finish.</p>
+</div>
+<div class="tv-cta"><a class="tv-cta-call" href="tel:+441483694144"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Call now</a><a class="tv-cta-enq" href="#quote">Enquire now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 96px 32px 120px">
+<h2 style="font-size: clamp(32px, 4vw, 48px); letter-spacing: -1px; margin-bottom: 40px">What's included</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="background: #141414; border: 1px solid #262626; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#578F28" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><h3 style="font-size: 20px">Regular trims</h3><p style="margin: 0; color: #BDBDBD; line-height: 1.6">One-off or seasonal trims to keep hedges in shape.</p></div>
+<div style="background: #141414; border: 1px solid #262626; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#578F28" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><h3 style="font-size: 20px">Height reductions</h3><p style="margin: 0; color: #BDBDBD; line-height: 1.6">Bringing tall hedges back down to a sensible height.</p></div>
+<div style="background: #141414; border: 1px solid #262626; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#578F28" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><h3 style="font-size: 20px">Width reductions</h3><p style="margin: 0; color: #BDBDBD; line-height: 1.6">Cutting back hedges that have spread over paths or lawns.</p></div>
+<div style="background: #141414; border: 1px solid #262626; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#578F28" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><h3 style="font-size: 20px">Conifer & laurel</h3><p style="margin: 0; color: #BDBDBD; line-height: 1.6">Experience with all common hedging species.</p></div>
+<div style="background: #141414; border: 1px solid #262626; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#578F28" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><h3 style="font-size: 20px">Nesting checks</h3><p style="margin: 0; color: #BDBDBD; line-height: 1.6">We check for nesting birds before any hedge work.</p></div>
+<div style="background: #141414; border: 1px solid #262626; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#578F28" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg><h3 style="font-size: 20px">Clippings removed</h3><p style="margin: 0; color: #BDBDBD; line-height: 1.6">All green waste cleared away and recycled.</p></div>
+</div>
+<div class="tv-cta"><a class="tv-cta-call" href="tel:+441483694144"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Call now</a><a class="tv-cta-enq" href="#quote">Enquire now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</section>
+
+<section style="background: #578F28; color: #FFFFFF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 110px 32px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="font-size: clamp(36px, 4.5vw, 56px); letter-spacing: -1.5px; line-height: 1.02; margin-bottom: 20px">Signs you may need hedge trimming</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #EAF4E2">Not sure? Book a FREE site assessment and we'll give you honest advice, with no obligation.</p>
+</div>
+<ul style="flex: 1 1 520px; min-width: 0; list-style: none; margin: 0; padding: 0; font-size: 19px; font-weight: 500; line-height: 1.5">
+<li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.25)"><span style="flex: none; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: #FFFFFF"></span><span>Your hedge is blocking paths, light or sightlines</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.25)"><span style="flex: none; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: #FFFFFF"></span><span>It has grown taller than you can safely reach</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.25)"><span style="flex: none; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: #FFFFFF"></span><span>It is looking thin, patchy or uneven</span></li>
+<li style="display: flex; gap: 14px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.25)"><span style="flex: none; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: #FFFFFF"></span><span>You would like it kept neat all year round</span></li>
+</ul>
+<div class="tv-cta tv-cta-g"><a class="tv-cta-call" href="tel:+441483694144"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Call now</a><a class="tv-cta-enq" href="#quote">Enquire now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+</section>
+
+<section id="gallery" style="max-width: 1280px; margin: 0 auto; padding: 120px 32px 0">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px">
+<h2 style="font-size: clamp(40px, 5vw, 64px); letter-spacing: -2px; line-height: 1">Our work</h2>
+<p style="margin: 0; color: #BDBDBD; font-size: 18px; max-width: 420px; line-height: 1.55">A look at recent tree surgery, hedge and clear-up jobs across Guildford and Surrey.</p>
+</div>
+<div class="tv-gal" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 240px; gap: 16px">
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; grid-column: span 2; grid-row: span 2">
+<img src="images/work/climbing-dismantle.jpg" alt="Treevolution climber dismantling a tall tree with a chainsaw" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; background: rgba(10,10,10,0.75); color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px">Sectional dismantling</figcaption>
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; ">
+<img src="images/work/hedge-before.jpg" alt="Overgrown conifer hedge before trimming" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; background: rgba(10,10,10,0.75); color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px">Hedge cut back</figcaption>
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; ">
+<img src="images/work/hedge-after.jpg" alt="The same hedge neatly trimmed after our visit" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%">
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; ">
+<img src="images/work/conifer-before.jpg" alt="Tall conifer beside a house before removal" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; background: rgba(10,10,10,0.75); color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px">Conifer removal</figcaption>
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; ">
+<img src="images/work/conifer-after.jpg" alt="The garden after the conifer was removed" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%">
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; ">
+<img src="images/work/willow-before.jpg" alt="Large willow uprooted across a lawn" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; background: rgba(10,10,10,0.75); color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px">Fallen willow cleared</figcaption>
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; ">
+<img src="images/work/willow-after.jpg" alt="The lawn cleared after the fallen willow was removed" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%">
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; ">
+<img src="images/work/stump-grinder-tracked.jpg" alt="Tracked stump grinder removing a stump" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; background: rgba(10,10,10,0.75); color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px">Stump grinding</figcaption>
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; ">
+<img src="images/work/stump-grinder.jpg" alt="Treevolution operator using a stump grinder beside a hedge" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; background: rgba(10,10,10,0.75); color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px">Stump removal</figcaption>
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; grid-column: span 2">
+<img src="images/work/cutting-logs.jpg" alt="Tree surgeon cutting a felled trunk into logs" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; background: rgba(10,10,10,0.75); color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px">Tree felling</figcaption>
+</figure>
+<figure class="tv-tile" style="margin: 0; position: relative; overflow: hidden; border-radius: 18px; background: #16230F; grid-column: span 2">
+<img src="images/work/hedge-chainsaw.jpg" alt="Tree surgeon cutting back overgrown shrubs with a chainsaw" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%">
+<figcaption style="position: absolute; left: 14px; bottom: 14px; background: rgba(10,10,10,0.75); color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px">Garden clearance</figcaption>
+</figure>
+</div>
+<div class="tv-cta"><a class="tv-cta-call" href="tel:+441483694144"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Call now</a><a class="tv-cta-enq" href="#quote">Enquire now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</section>
+
+<section id="reviews" style="padding: 120px 0">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px 48px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<h2 style="font-size: clamp(40px, 5vw, 64px); letter-spacing: -2px; line-height: 1">What our customers say</h2>
+<p style="margin: 0; color: #BDBDBD; font-size: 18px; max-width: 400px; line-height: 1.55">Reviews from homes and businesses across Guildford and Surrey.</p>
+</div>
+<div class="tv-marquee" style="overflow: hidden; width: 100%">
+<div class="tv-track" style="display: flex; gap: 20px; width: max-content; padding: 0 10px">
+
+<figure style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Great team, friendly, punctual and did a great job taking out an overly mature light and moisture-sucking pine to give oak tree room to breathe. Cleared up really well and left me with manageable logs for wood burner (when seasoned). Always a pleasure to have Vinnie, Nicole and team around!</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Rob C.</strong></figcaption>
+</figure>
+
+<figure style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">I was very pleased with the work, they took great care with a mature tree that needed to be treated gently. They also did an excellent job of clearing up after the work and everywhere was left tidy and clear of debris.</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Liz H.</strong></figcaption>
+</figure>
+
+<figure style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Excellent company to deal with. The guys turned up on time, did an excellent job, cleared away branches and leaves from my back garden efficiently. They were pleasant, helpful and I would definitely use them again. Invoicing was quick and easy.</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">K. O.</strong></figcaption>
+</figure>
+
+<figure style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">The best tree services we have ever used. Very professional and competent and at the same time very friendly. They pruned back heavily and oak tree, removed processionary oak moth and also cut back a lot of bushes. Highly recommended!</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Martha W.</strong></figcaption>
+</figure>
+
+<figure style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Lovely team. Very quick to come back to me and good comms. Great price for works needed and was done within the week from my quote. Work was done quick and they took away everything with them. I would recommend!</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Londo M.</strong></figcaption>
+</figure>
+
+<figure style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Vinnie, Nicole and the team are fantastic. The felling of our two trees was completed on time and to estimate. The weather on the day was horrible but they still got the job done and tidied up despite the wind and rain. Their prices are also very, very competitive. Highly recommended!</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Johnathan L.</strong></figcaption>
+</figure>
+
+<figure style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Vinnie and the team are fantastic. They have an extensive knowledge of trees to help advise on their proper management. They arrived on time, trimmed back several trees to increase light and left the garden tidy afterwards. The team worked hard and delivered a transformational impact on my garden. Would highly recommend.</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Jamie M.</strong></figcaption>
+</figure>
+
+<figure aria-hidden="true" style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Great team, friendly, punctual and did a great job taking out an overly mature light and moisture-sucking pine to give oak tree room to breathe. Cleared up really well and left me with manageable logs for wood burner (when seasoned). Always a pleasure to have Vinnie, Nicole and team around!</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Rob C.</strong></figcaption>
+</figure>
+
+<figure aria-hidden="true" style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">I was very pleased with the work, they took great care with a mature tree that needed to be treated gently. They also did an excellent job of clearing up after the work and everywhere was left tidy and clear of debris.</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Liz H.</strong></figcaption>
+</figure>
+
+<figure aria-hidden="true" style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Excellent company to deal with. The guys turned up on time, did an excellent job, cleared away branches and leaves from my back garden efficiently. They were pleasant, helpful and I would definitely use them again. Invoicing was quick and easy.</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">K. O.</strong></figcaption>
+</figure>
+
+<figure aria-hidden="true" style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">The best tree services we have ever used. Very professional and competent and at the same time very friendly. They pruned back heavily and oak tree, removed processionary oak moth and also cut back a lot of bushes. Highly recommended!</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Martha W.</strong></figcaption>
+</figure>
+
+<figure aria-hidden="true" style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Lovely team. Very quick to come back to me and good comms. Great price for works needed and was done within the week from my quote. Work was done quick and they took away everything with them. I would recommend!</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Londo M.</strong></figcaption>
+</figure>
+
+<figure aria-hidden="true" style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Vinnie, Nicole and the team are fantastic. The felling of our two trees was completed on time and to estimate. The weather on the day was horrible but they still got the job done and tidied up despite the wind and rain. Their prices are also very, very competitive. Highly recommended!</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Johnathan L.</strong></figcaption>
+</figure>
+
+<figure aria-hidden="true" style="margin: 0; width: 380px; flex: none; background: #141414; border: 1px solid #262626; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<svg width="36" height="28" viewBox="0 0 36 28" fill="#578F28" aria-hidden="true"><path d="M0 28V16C0 7 5 1 14 0v6c-5 1-7 4-7 9h7v13H0zm22 0V16c0-9 5-15 14-16v6c-5 1-7 4-7 9h7v13H22z"></path></svg>
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5F5F2; flex: 1">Vinnie and the team are fantastic. They have an extensive knowledge of trees to help advise on their proper management. They arrived on time, trimmed back several trees to increase light and left the garden tidy afterwards. The team worked hard and delivered a transformational impact on my garden. Would highly recommend.</blockquote>
+<figcaption style="font-size: 14px; color: #BDBDBD"><strong style="color: #F5F5F2; font-weight: 600">Jamie M.</strong></figcaption>
+</figure>
+
+</div>
+</div>
+<div class="tv-cta tv-cta-pad"><a class="tv-cta-call" href="tel:+441483694144"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Call now</a><a class="tv-cta-enq" href="#quote">Enquire now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</section>
+
+<section id="services" style="max-width: 1280px; margin: 0 auto; padding: 0 32px 0">
+<h2 style="font-size: clamp(28px, 3.5vw, 40px); letter-spacing: -1px; margin-bottom: 28px">Our other services</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="tree-pruning.html" style="border: 1.5px solid #3A3A3A; border-radius: 999px; padding: 12px 22px; font-weight: 600; color: #F5F5F2">Tree pruning & crown work →</a>
+<a href="tree-removal-felling.html" style="border: 1.5px solid #3A3A3A; border-radius: 999px; padding: 12px 22px; font-weight: 600; color: #F5F5F2">Tree removals & felling →</a>
+<a href="stump-grinding.html" style="border: 1.5px solid #3A3A3A; border-radius: 999px; padding: 12px 22px; font-weight: 600; color: #F5F5F2">Stump grinding & removal →</a>
+<a href="emergency-call-outs.html" style="border: 1.5px solid #3A3A3A; border-radius: 999px; padding: 12px 22px; font-weight: 600; color: #F5F5F2">Emergency call-outs →</a>
+<a href="tree-health.html" style="border: 1.5px solid #3A3A3A; border-radius: 999px; padding: 12px 22px; font-weight: 600; color: #F5F5F2">Tree health →</a>
+</div>
+<div class="tv-cta"><a class="tv-cta-call" href="tel:+441483694144"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>Call now</a><a class="tv-cta-enq" href="#quote">Enquire now<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</section>
+
+<section id="quote" style="max-width: 1280px; margin: 0 auto; padding: 110px 32px 120px">
+<div style="background: #141414; border: 1px solid #262626; border-top: 4px solid #578F28; border-radius: 28px; padding: 56px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px; min-width: 0">
+<h2 style="font-size: clamp(32px, 4vw, 48px); letter-spacing: -1.5px; line-height: 1.05; margin-bottom: 20px">FREE Tree Assessment &amp; No-Obligation Quote</h2>
+<p style="margin: 0 0 28px; color: #BDBDBD; font-size: 17px; line-height: 1.6">Tell us about your hedge trimming job and we'll get back to you.</p>
+<p style="margin: 0 0 8px; font-weight: 600">01483 694144</p>
+<p style="margin: 0"><a href="mailto:admin@treevolutionservices.co.uk">admin@treevolutionservices.co.uk</a></p>
+</div>
+<div class="tv-thanks tv-hide" style="display: contents">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<h3 style="font-size: 32px; color: #578F28">Thanks — we'll be in touch.</h3>
+<p style="margin: 0; color: #BDBDBD">Your request for a FREE assessment has been received.</p>
+</div>
+</div>
+<div class="tv-formwrap" style="display: contents">
+<form data-tv-form style="flex: 1 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">Name<input name="name" autocomplete="name" required placeholder="Your full name" style="background: #0A0A0A; border: 1px solid #3A3A3A; border-radius: 10px; padding: 12px 14px; color: #F5F5F2"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">Phone number<input name="phone" type="tel" autocomplete="tel" required placeholder="07..." style="background: #0A0A0A; border: 1px solid #3A3A3A; border-radius: 10px; padding: 12px 14px; color: #F5F5F2"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com" style="background: #0A0A0A; border: 1px solid #3A3A3A; border-radius: 10px; padding: 12px 14px; color: #F5F5F2"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">Post code<input name="postcode" autocomplete="postal-code" required placeholder="e.g. GU1 1AA" style="background: #0A0A0A; border: 1px solid #3A3A3A; border-radius: 10px; padding: 12px 14px; color: #F5F5F2"></label>
+<label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 500">Message<textarea name="message" rows="4" required placeholder="Tell us about the work you need" style="background: #0A0A0A; border: 1px solid #3A3A3A; border-radius: 10px; padding: 12px 14px; color: #F5F5F2; resize: vertical"></textarea></label>
+<button type="submit" style="grid-column: 1 / -1; background: #578F28; color: #FFFFFF; border: 0; border-radius: 999px; padding: 16px; font-weight: 700; font-size: 16px; cursor: pointer; min-height: 52px">Request my FREE assessment</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #262626">
+<div style="max-width: 1280px; margin: 0 auto; padding: 40px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #9A9A9A">
+<span>© 2026 Treevolution. All rights reserved.</span>
+<span>Fir Tree Road, Banstead, SM7 1NH</span>
+<span style="display: flex; flex-wrap: wrap; gap: 20px"><a href="contact.html" style="color: #9A9A9A">Contact us</a><a href="privacy-policy.html" style="color: #9A9A9A">Privacy policy</a><a href="terms-of-use.html" style="color: #9A9A9A">Terms of use</a><a href="#" data-cookie-settings style="color: #9A9A9A">Cookie settings</a></span>
+</div>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
