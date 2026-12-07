@@ -16,7 +16,7 @@ Replying to an enquiry email replies to the customer.
 
 IMAGES
 The client's own job photos are in /images/work and are used for the service cards, service pages and the "Our work" gallery.
-Still stock (check licences or replace): images/tree-pruning.jpg (homepage banner) and images/tree-health.jpg (tree health card and page).
+All photos are the client's own, including the homepage banner (hero-climbers-oak.jpg).
 The homepage banner needs a large landscape photo (at least 1600px wide); the client photos are 600px square, which is too small for it.
 
 COOKIES / GOOGLE CONSENT MODE
