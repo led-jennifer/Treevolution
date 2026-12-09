@@ -10,7 +10,7 @@ BEFORE GOING LIVE, replace these placeholders in every .html file (search for "[
 
 FORMS
 All quote forms post to /api/enquiry (api/enquiry.js), which emails them through Resend
-from forms@mail.leadseveryday.co.uk to admin@treevolutionservices.co.uk and leads@leadseveryday.co.uk.
+from forms@mail.leadseveryday.co.uk to admin@treevolutiontreeservices.co.uk and leads@leadseveryday.co.uk.
 The Vercel project needs the environment variable RESEND_API_KEY (Production) for this to work.
 Replying to an enquiry email replies to the customer.
 

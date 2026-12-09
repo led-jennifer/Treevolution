@@ -2,7 +2,7 @@
 // Needs the environment variable RESEND_API_KEY set in Vercel (Project → Settings → Environment Variables).
 
 const FROM = 'Treevolution Website <forms@mail.leadseveryday.co.uk>';
-const TO = ['admin@treevolutionservices.co.uk', 'leads@leadseveryday.co.uk'];
+const TO = ['admin@treevolutiontreeservices.co.uk', 'leads@leadseveryday.co.uk'];
 
 const FIELDS = [
   ['service', 'Service'],
