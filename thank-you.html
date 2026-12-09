@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="consent.js"></script>
+<script src="consent.js" defer></script>
 <title>Thank You — Treevolution</title>
 <meta name="description" content="Thank you for your enquiry. Treevolution Tree Surgery will be in touch shortly.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="images/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="images/favicon.png">
+<link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Montserrat';font-style:normal;font-weight:600 900;font-display:swap;src:url(fonts/montserrat.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}</style>
 <style>
 body{margin:0;background:#0A0A0A}
 *{box-sizing:border-box}
@@ -81,7 +82,7 @@ input,select,textarea{font:inherit}
 
 <header class="tv-header" style="max-width: 1280px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <button type="button" class="tv-burger" aria-label="Open menu" aria-expanded="false" aria-controls="tv-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><g class="tv-bars"><path d="M4 7h16M4 12h16M4 17h16"></path></g><g class="tv-x"><path d="M6 6l12 12M18 6L6 18"></path></g></svg></button>
-<a class="tv-logo" href="index.html" aria-label="Treevolution Tree Surgery, home" style="display: flex; align-items: center"><img src="images/logo-transparent.png" alt="Treevolution Tree Surgery" style="height: 64px; width: auto; display: block"></a>
+<a class="tv-logo" href="index.html" aria-label="Treevolution Tree Surgery, home" style="display: flex; align-items: center"><img src="images/logo-sm.png" width="172" height="64" alt="Treevolution Tree Surgery" style="height: 64px; width: auto; display: block"></a>
 <nav id="tv-nav" class="tv-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center; font-size: 15px; font-weight: 500">
 <a href="index.html" style="color: #BDBDBD">Home</a>
 <a href="index.html#about" style="color: #BDBDBD">About</a>
@@ -113,6 +114,6 @@ input,select,textarea{font:inherit}
 </div>
 </footer>
 </div>
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
