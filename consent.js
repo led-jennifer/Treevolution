@@ -9,7 +9,7 @@
 // Leave both empty and the banner still works, but no tracking is loaded.
 (function () {
   var GA4_ID = '';
-  var GTM_ID = '';
+  var GTM_ID = 'GTM-K4CNJDDW';
 
   var KEY = 'tv_consent';
   var VERSION = 1; // bump to ask everyone again (e.g. after adding new cookies)
